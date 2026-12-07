@@ -2,12 +2,7 @@
 
 **Undo for every coding agent. Even what it did in the shell.**
 
-> **Status: concept.** Nothing to install yet. This README describes what is being built.
-> If you want it, star the repo and add a 👍 to [issue #1](../../issues/1). The amount of interest decides whether it ships.
-
-![Concept demo: an agent deletes a folder with rm -rf, shellundo restores it](demo.svg)
-
-*The animation above is a mockup of the planned behavior, not a recording.*
+> **Status: not pursued.** Working tools already cover this gap: [agent-ctrlz](https://github.com/kushoevskiv/agent-ctrlz), [unwreck](https://github.com/ayushdoesdev/unwreck), [ai-undo](https://github.com/kerimqzt/ai-undo). See the discussion in [openai/codex#9203](https://github.com/openai/codex/issues/9203).
 
 ---
 
